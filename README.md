@@ -1,8 +1,12 @@
-# Maia SDR (PUZHI PZSDR P201Pro fork)
+# Maia SDR (PUZHI PZSDR P201Pro & OpenSource SDRLab / PlutoSky R2 fork)
 
-This fork of [maia-sdr/maia-sdr](https://github.com/maia-sdr/maia-sdr) adds the `maia-hdl/projects/pzsdr_p201pro` Vivado project for the **PUZHI PZSDR P201Pro** (`XC7Z020-2CLG400` + `AD9361`/`AD9363`).
+This fork of [maia-sdr/maia-sdr](https://github.com/maia-sdr/maia-sdr) adds Vivado HDL projects for two Zynq-7020 + AD936x boards:
 
-- Prebuilt P201Pro DFU firmware releases and flashing instructions: [GlassOnTin/plutosdr-fw](https://github.com/GlassOnTin/plutosdr-fw/releases/latest)
+- **PUZHI PZSDR P201Pro / P203Pro** (`maia-hdl/projects/pzsdr_p201pro`): `XC7Z020-2CLG400` + CMOS `AD9361`/`AD9363`
+- **OpenSource SDRLab 7020 / PlutoSky R2** (`maia-hdl/projects/opensourcesdrlab`): `XC7Z020-2CLG484` + LVDS `AD9361` + PL RGMII Gigabit Ethernet + `ADF4001` VCTCXO PLL
+
+Links:
+- Prebuilt firmware releases (`.dfu`, `.itb`, `.xsa`) and installation instructions: [GlassOnTin/plutosdr-fw](https://github.com/GlassOnTin/plutosdr-fw)
 - P201Pro hardware reverse-engineering notes and pinout tables: [GlassOnTin/pzsdr-p201pro](https://github.com/GlassOnTin/pzsdr-p201pro)
 - Upstream discussion: [maia-sdr/maia-sdr#163](https://github.com/maia-sdr/maia-sdr/issues/163)
 
